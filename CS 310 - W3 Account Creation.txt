@@ -1,0 +1,14 @@
+CS 310 - W3 Account Creation
+9/15/25
+By Heidi Blank
+
+How did you store the values used later in the confirmation?
+- I stored the values in variables after using the read command 
+for user input, so that I could use the user input later.
+
+How did you create the username value?
+- I created the username value by getting the full name from 
+the user and then getting the substrings of the first and last 
+name of the user separated once a " " space was found in the string.
+I stored the substrings in variables and then combined them with a dash
+to get the username.
